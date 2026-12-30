@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Bistrô Maringá | Bocaina de Minas</title>
+<meta name="description" content="Bistrô Maringá, na Alameda Gastronômica Tia Sofia, em Bocaina de Minas. Veja os pratos e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#1b110b;--noite2:#2a1b12;--toalha:#c8431c;--toalha-esc:#a4330f;--creme:#f6ecda;--creme2:#efe0c6;--brilho:#f2a25f;--ervas:#4d6a2f;--tx:#2a1b12;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--creme);color:var(--tx);line-height:1.55;font-size:17px;padding-bottom:0}
+h1,h2,h3,.serif{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;line-height:1.12}
+a{color:inherit}
+.wrap{padding:0 var(--m);max-width:1160px;margin:0 auto}
+section{padding:72px 0}
+.rot{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+.claro .rot{color:var(--toalha-esc)}.escuro .rot{color:var(--brilho)}
+.escuro{background:var(--noite);color:var(--creme)}
+.laranja{background:var(--toalha);color:#fff}.laranja .rot{color:#fff}
+h2{font-size:clamp(30px,8vw,46px);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font-weight:700;text-decoration:none;font-size:17px;border-radius:4px;background:var(--toalha);color:#fff}
+.btn.e{background:var(--creme);color:var(--noite)}
+.btn.o{background:transparent;border:2px solid currentColor;color:inherit}
+/* topo */
+.topo{padding:0;background:var(--noite);color:var(--creme)}
+.topo .pic{aspect-ratio:4/3.1;overflow:hidden}.topo .pic img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 52px;max-width:1160px;margin:0 auto}
+.topo h1{font-size:clamp(38px,11vw,64px);margin-bottom:18px}
+.topo h1 em{color:var(--brilho);font-style:italic;font-weight:400}
+.topo p{max-width:34em;margin-bottom:26px;opacity:.92}
+.bts{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){.topo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:640px}.topo .pic{aspect-ratio:auto;order:2}.topo .tx{align-self:center;padding:60px 56px}}
+/* nota */
+.nota{padding:34px 0;background:var(--toalha);color:#fff}
+.nota .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline}
+.nota b{font-family:'Libre Baskerville',serif;font-size:54px;line-height:1}
+.nota span{font-size:17px}
+/* vitrine */
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:34px}
+.card .pic{aspect-ratio:4/4.6;overflow:hidden;background:var(--creme2)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:26px;margin:18px 0 8px}
+.card p{margin-bottom:16px;max-width:30em}
+.card .btn{min-height:48px;padding:0 22px;font-size:16px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 36px}.card:nth-child(5){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}.card:nth-child(5) .pic{aspect-ratio:4/3}}
+/* frase */
+.frase p{font-family:'Libre Baskerville',serif;font-size:clamp(28px,7.4vw,48px);line-height:1.25;max-width:20em}
+/* ocasioes */
+.oc{display:grid;gap:0;margin-top:30px;border-top:1px solid rgba(246,236,218,.25)}
+.oc div{padding:30px 0;border-bottom:1px solid rgba(246,236,218,.25)}
+.oc h3{font-size:24px;margin-bottom:8px;color:var(--brilho)}
+.oc p{max-width:32em;opacity:.92}
+@media(min-width:900px){.oc{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+/* casa */
+.casa .g{display:grid;gap:22px;margin-top:30px}
+.casa .pic{overflow:hidden}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa .a{aspect-ratio:4/3}.casa .b{aspect-ratio:4/5}
+.casa .info{margin-top:30px;font-size:18px}
+.casa .info p+p{margin-top:8px}
+@media(min-width:900px){.casa .g{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.gal .pic{overflow:hidden;aspect-ratio:1}.gal .pic img{width:100%;height:100%;object-fit:cover}
+.gal .l{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .l{grid-column:span 2;aspect-ratio:auto}}
+/* depoimentos */
+.dep{display:grid;gap:22px;margin-top:30px}
+.dep blockquote{background:var(--creme);color:var(--tx);padding:28px 24px;border-left:6px solid var(--toalha)}
+.dep blockquote p{font-family:'Libre Baskerville',serif;font-size:18px;line-height:1.55;margin-bottom:16px;white-space:pre-line}
+.dep cite{font-style:normal;font-weight:700;font-size:15px;color:var(--toalha-esc)}
+@media(min-width:900px){.dep{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.pedido form{margin-top:26px;background:var(--creme);color:var(--tx);padding:28px 22px;max-width:640px}
+.pedido fieldset{border:0;padding:0;margin-bottom:18px}
+.pedido legend{font-family:'Libre Baskerville',serif;font-weight:700;font-size:22px;margin-bottom:14px}
+.pedido fieldset label{display:flex;align-items:center;padding:12px 16px;margin-bottom:8px;background:#fff;border:2px solid var(--creme2);font-weight:500}
+.pedido label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+.pedido label:has(:focus-visible){outline:3px solid var(--toalha);outline-offset:2px}
+.pedido .det{display:block;font-weight:700;margin-bottom:8px}
+.pedido input[type=text]{padding:12px 14px;border:2px solid var(--creme2);background:#fff;font-family:inherit;color:var(--tx)}
+.pedido [data-msg]{margin:18px 0;padding:14px 16px;background:var(--creme2);font-size:16px}
+.pedido .btn{width:100%}
+/* duvidas */
+.duv details{border-bottom:1px solid rgba(42,27,18,.25)}
+.duv summary{font-family:'Libre Baskerville',serif;font-weight:700;font-size:19px;padding:14px 0}
+.duv details p{padding:0 0 20px;max-width:34em}
+.duv .l{max-width:760px;margin-top:24px;border-top:1px solid rgba(42,27,18,.25)}
+/* horario */
+.hor table{border-collapse:collapse;width:100%;max-width:520px;margin:24px 0}
+.hor td{padding:13px 0;border-bottom:1px solid rgba(246,236,218,.25);font-size:18px}
+.hor td:last-child{text-align:right;font-weight:700}
+.hor .f td:last-child{color:#f4b67f}
+.hor p{margin-bottom:8px}
+footer{background:var(--noite);color:var(--creme);padding:0 0 calc(110px + env(safe-area-inset-bottom));font-size:14px;opacity:1}
+footer .wrap{padding-top:22px;border-top:1px solid rgba(246,236,218,.2)}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s;display:flex}
+.fixo.v{transform:none}
+.fixo .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:900px){.fixo{left:auto;width:280px}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+
+<header class="topo">
+ <div class="pic" data-entra="foto"><div class="pic"><img src="img/petisco.jpg" width="1000" height="750" alt="Quatro porções no prato branco sobre toalha laranja" fetchpriority="high"></div></div>
+ <div class="tx">
+  <span class="rot" data-abre="0" style="color:var(--brilho)">Bistrô Maringá · Bocaina de Minas</span>
+  <h1 data-abre="1">Mesa posta, <em>vela acesa</em> e prato quente.</h1>
+  <p data-abre="2">Massas, truta e petiscos no bistrô da Alameda Gastronômica Tia Sofia. Escolha o que vai pra mesa e chame a gente no WhatsApp.</p>
+  <div class="bts" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="#pedido">Montar meu pedido</a>
+   <a class="btn o" data-btn href="#pratos">Ver os pratos</a>
+  </div>
+ </div>
+</header>
+
+<div class="nota"><div class="wrap"><b>4,6</b><span>nota no Google, em 513 avaliações de quem já sentou à mesa.</span></div></div>
+
+<section id="pratos" class="claro"><div class="wrap">
+ <span class="rot">Os pratos</span>
+ <h2>O que sai da cozinha</h2>
+ <p style="max-width:32em">Cinco jeitos de começar a conversa. Toque em pedir e a mensagem já vai pronta pro WhatsApp.</p>
+ <div class="cards">
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/petisco2.jpg" width="840" height="525" loading="lazy" alt="Petiscos servidos em fileira no prato branco"></div><h3>Para começar a mesa</h3><p>Porções pequenas no prato comprido, boas para dividir enquanto o resto chega.</p><a class="btn" data-btn href="#" data-p="Para começar a mesa">Pedir este</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/massa.jpg" width="720" height="720" loading="lazy" alt="Massa artesanal com molho e manjericão"></div><h3>Massa artesanal</h3><p>As massas feitas na casa são citadas por quem já foi: um dos motivos de voltar.</p><a class="btn" data-btn href="#" data-p="Massa artesanal">Pedir este</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/truta.jpg" width="670" height="800" loading="lazy" alt="Truta dourada com amêndoas"></div><h3>Truta</h3><p>Prato que aparece nas avaliações do Google, com várias opções no cardápio.</p><a class="btn" data-btn href="#" data-p="Truta">Pedir este</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" width="1000" height="700" loading="lazy" alt="Torta folhada com amêndoas laminadas"></div><h3>Torta folhada com amêndoas</h3><p>Massa folhada dourada, para quem quer um prato mais leve ao lado da salada.</p><a class="btn" data-btn href="#" data-p="Torta folhada com amêndoas">Pedir este</a></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/carne2.jpg" width="900" height="750" loading="lazy" alt="Carne com massa e queijo ralado no prato branco"></div><div><h3>Carne da casa</h3><p>Corte com molho escuro e acompanhamento, para o jantar que pede prato cheio.</p><a class="btn" data-btn href="#" data-p="Carne da casa">Pedir este</a></div></article>
+ </div>
+</div></section>
+
+<section class="escuro frase"><div class="wrap">
+ <span class="rot">A casa</span>
+ <p data-palavras>Chegou com fome, sentou, viu a vela na mesa e ficou. É por isso que muita gente volta sempre que passa por Maringá.</p>
+</div></section>
+
+<section class="escuro" style="padding-top:0"><div class="wrap">
+ <span class="rot">Para quando</span>
+ <h2>Uma mesa para cada ocasião</h2>
+ <div class="oc">
+  <div><h3>Jantar à luz de vela</h3><p>Quinta, sexta e sábado a cozinha abre às 12h30 e vai até as 22h. Hora de sobra para um jantar sem pressa.</p></div>
+  <div><h3>Almoço de domingo</h3><p>No domingo as portas abrem às 12h30 e ficam até as 17h. Chame a família toda.</p></div>
+  <div><h3>Passeio por Maringá</h3><p>Quem visita Maringá e Visconde de Mauá já fez do bistrô parada certa, como conta um cliente de longa data.</p></div>
+  <div><h3>Reunir amigos</h3><p>Pratos para dividir, massas e truta para todos os gostos. Diga quantos vão e a gente combina pelo WhatsApp.</p></div>
+ </div>
+</div></section>
+
+<section class="claro casa"><div class="wrap">
+ <span class="rot">Como chegar</span>
+ <h2>Alameda Gastronômica Tia Sofia</h2>
+ <div class="g">
+  <div class="pic a" data-entra="foto"><div class="pic" style="height:100%"><img src="img/noite.jpg" width="1200" height="675" loading="lazy" alt="Varanda do bistrô iluminada à noite"></div></div>
+  <div class="pic b" data-entra="foto"><div class="pic" style="height:100%"><img src="img/fachada.jpg" width="1200" height="1387" loading="lazy" alt="Entrada do Bistrô Maringá com jardim de flores"></div></div>
+ </div>
+ <div class="info"><p><b>Endereço:</b> Al. Gastronômica Tia Sofia, Mirantão, Bocaina de Minas - MG, 37340-000.</p><p><b>WhatsApp:</b> (24) 99954-6718</p><p>Varanda com mesas, jardim na entrada e luz acesa no começo da noite.</p></div>
+</div></section>
+
+<section class="escuro"><div class="wrap">
+ <span class="rot">Galeria</span>
+ <h2>Mais um pouco da mesa</h2>
+ <div class="gal">
+  <div class="pic l"><img src="img/prato.jpg" width="1200" height="1031" loading="lazy" alt="Massa e truta no mesmo prato"></div>
+  <div class="pic"><img src="img/salada.jpg" width="1200" height="800" loading="lazy" alt="Salada com flor"></div>
+  <div class="pic"><img src="img/carne.jpg" width="1200" height="900" loading="lazy" alt="Carne com massa"></div>
+  <div class="pic"><img src="img/jardim.jpg" width="1200" height="700" loading="lazy" alt="Jardim e entrada"></div>
+  <div class="pic"><img src="img/torta.jpg" width="1200" height="840" loading="lazy" alt="Torta com amêndoas"></div>
+ </div>
+</div></section>
+
+<section class="laranja"><div class="wrap">
+ <span class="rot">Quem foi, contou</span>
+ <h2>Quem deu 5 estrelas</h2>
+ <div class="dep">
+  <blockquote><p>Comida excelente, saborosa, muitas opções de pratos com truta... pra todos os gostos! Excelente experiência!</p><cite>Gabriela R. · no Google</cite></blockquote>
+  <blockquote><p>Já sou cliente há bastante tempo. Sempre que visitamos Maringá (Visconde de Mauá), fazemos uma refeição no Bistrô. Gostamos de tudo, mais o atendimento e o sabor nos alimentos são diferenciais na nossa escolha.</p><cite>Marcos B. · no Google</cite></blockquote>
+  <blockquote><p>Surpreendente as trutas. Pedimos foi pratos. Bem preparados, deliciosos. Preços justíssimo. Voltarei com certeza!!</p><cite>Pedro F. · no Google</cite></blockquote>
+  <blockquote><p>Estávamos em 3 adultos e 1 criança e com fome e resolvemos passear e encontramos esse lugar que nos pareceu bem agradável.  Velas nas mesas e clima bacana.
+Sentamos e pedirmos fettuccine ao pesto com carne, trufa a crosta de gergelim e truta a espanhola.
+Estava tudo muito bom em destaque para as massas feitas artesanalmente e muito boas.</p><cite>Sebastião Z. · no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="escuro pedido" id="pedido"><div class="wrap">
+ <span class="rot">Monte o pedido</span>
+ <h2>O que vai pra mesa hoje?</h2>
+ <p style="max-width:30em">Marque o que quer. A mensagem se escreve sozinha e você só envia.</p>
+ <form data-pedido="5524999546718" data-oi="Oi, Bistrô Maringá! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="petiscos para começar">Para começar a mesa</label>
+   <label><input type="checkbox" value="massa artesanal" checked>Massa artesanal</label>
+   <label><input type="checkbox" value="truta">Truta</label>
+   <label><input type="checkbox" value="torta folhada com amêndoas">Torta folhada com amêndoas</label>
+   <label><input type="checkbox" value="carne da casa">Carne da casa</label>
+  </fieldset>
+  <label class="det" for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Bistrô Maringá! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5524999546718" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="claro duv"><div class="wrap">
+ <span class="rot">Dúvidas</span>
+ <h2>Antes de pedir</h2>
+ <div class="l">
+  <details><summary>Como faço o pedido?</summary><p>Marque os pratos no pedido acima e envie a mensagem pelo WhatsApp. A equipe responde por lá.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+  <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Que dias vocês abrem?</summary><p>Segunda, das 12h30 às 21h. Quinta a sábado, das 12h30 às 22h. Domingo, das 12h30 às 17h. Terça e quarta fechado.</p></details>
+  <details><summary>Onde fica?</summary><p>Alameda Gastronômica Tia Sofia, Mirantão, Bocaina de Minas - MG.</p></details>
+  <details><summary>Posso reservar mesa?</summary><p>Pergunte no WhatsApp.</p></details>
+ </div>
+</div></section>
+
+<section class="escuro hor"><div class="wrap">
+ <span class="rot">Horário</span>
+ <h2>Quando abrir a porta</h2>
+ <table>
+  <tr><td>Segunda</td><td>12h30 às 21h</td></tr>
+  <tr class="f"><td>Terça</td><td>Fechado</td></tr>
+  <tr class="f"><td>Quarta</td><td>Fechado</td></tr>
+  <tr><td>Quinta</td><td>12h30 às 22h</td></tr>
+  <tr><td>Sexta</td><td>12h30 às 22h</td></tr>
+  <tr><td>Sábado</td><td>12h30 às 22h</td></tr>
+  <tr><td>Domingo</td><td>12h30 às 17h</td></tr>
+ </table>
+ <p>Al. Gastronômica Tia Sofia, Mirantão, Bocaina de Minas - MG.</p>
+ <p style="margin-bottom:24px">WhatsApp (24) 99954-6718</p>
+ <a class="btn e" data-btn href="https://wa.me/5524999546718?text=Oi%2C%20Bistr%C3%B4%20Maring%C3%A1!" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+<footer><div class="wrap">Bistrô Maringá · Bocaina de Minas - MG</div></footer>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Montar meu pedido</a></div>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('v',scrollY>700)}addEventListener('scroll',s,{passive:true});s();
+var m=encodeURIComponent;document.querySelectorAll('[data-p]').forEach(function(a){a.href='https://wa.me/5524999546718?text='+m('Oi, Bistrô Maringá! Vim pelo site e quero pedir: '+a.dataset.p+'. O que tem hoje e qual o valor?');a.target='_blank';a.rel='noopener'})})();
+</script>
+<script src="kit.js" defer></script>
+</body></html>
